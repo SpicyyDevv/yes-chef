@@ -1,0 +1,12 @@
+{
+ "client_id": "https://spicyydevv.github.io/yes-chef/app.json",
+ "client_name": "Yes Chef",
+ "redirect_uris": [
+  "http://127.0.0.1:47831/callback",
+  "http://127.0.0.1:47832/callback",
+  "http://127.0.0.1:47833/callback"
+ ],
+ "grant_types": ["authorization_code", "refresh_token"],
+ "response_types": ["code"],
+ "token_endpoint_auth_method": "none"
+}
